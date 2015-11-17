@@ -59,52 +59,52 @@ Fixing these problems will allow the creation of a basic infrastructure that wil
 
 ## Major points
 
-One view of authoritative hydrometric sites in NZ river network
-registry of authoritative data providers
-harmonisation of data models
-EODP implementation
-Linking of observations to observed river segments
-Topological searches enabled across the observation/river network
-Language conversion English/Maori
-Exploring the best option of time series data display (cross-sections/long-sections)
-Empowering a federated architecture for any temporal/spatial environmental observation in a national context
+* One view of authoritative hydrometric sites in NZ river network
+* registry of authoritative data providers
+* harmonisation of data models
+* EODP implementation
+* Linking of observations to observed river segments
+* Topological searches enabled across the observation/river network
+* Language conversion English/Maori
+* Exploring the best option of time series data display (cross-sections/long-sections)
+* Empowering a federated architecture for any temporal/spatial environmental observation in a national context
 
 ## Long Term impact
-•	To connect to spatial relevance/context - Reestablishment of authoritative
-•	river naming index
-•	site name index
-•	Documentation and recommendations on 
-•	best practice
-•	lessons learnt
-•	seed grant
-•	governance
-•	national implementation
-•	conventions and policies supporting linked data
-•	Uri naming
-•	architecture
-•	persistance
-•	resource needs / long term funding
-•	NZ environmental observation catalogue for international partnership
-•	Feed into WMO Information System GBIF GEOSS
+* To connect to spatial relevance/context - Reestablishment of authoritative
+* river naming index
+* site name index
+* Documentation and recommendations on 
+* best practice
+* lessons learnt
+* seed grant
+* governance
+* national implementation
+* conventions and policies supporting linked data
+* Uri naming
+* architecture
+* persistance
+* resource needs / long term funding
+* NZ environmental observation catalogue for international partnership
+* Feed into WMO Information System GBIF GEOSS
 
 ## Story points
 
-•	Hutt Valley as focus area?
-•	How do floods modify the geomorphology of catchments?
-•	We are enabling harmonised discovery of hydrologic observations federated across various agencies through implementation of national registries / standards based mechanisms
-•	Looking into morphological changes after flooding event to plan for future flooding events and analyse risks to critical/cultural (include Maori) protection assets
-•	Information flow
-•	Choosing a river
-•	Looking at reaches
-•	Discovering what time series info is available
-•	accessing analysing x-sectional information/data
-•	Requires
-•	harmonisation between time series of hydrological information and reach characteristics
-•	geomorphology
-•	
-•	Bring together data from a selected set of councils and NIWA
-•	
-•	About data reuse enabling simplified access to reduce cost and provide access to authoritative data. 
+* Hutt Valley as focus area?
+* How do floods modify the geomorphology of catchments?
+* We are enabling harmonised discovery of hydrologic observations federated across various agencies through implementation of national registries / standards based mechanisms
+* Looking into morphological changes after flooding event to plan for future flooding events and analyse risks to critical/cultural (include Maori) protection assets
+* Information flow
+* Choosing a river
+* Looking at reaches
+* Discovering what time series info is available
+* accessing analysing x-sectional information/data
+* Requires
+  * harmonisation between time series of hydrological information and reach characteristics
+  * geomorphology
+
+* Bring together data from a selected set of councils and NIWA
+
+* About data reuse enabling simplified access to reduce cost and provide access to authoritative data. 
 
 
 
