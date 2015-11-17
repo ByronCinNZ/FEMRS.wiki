@@ -1,14 +1,14 @@
-Scenario
+# Scenario
 
-Summary
+## **Summary**
 
 •	This project seeks to provide basic infrastructure to support a harmonized approach to monitoring rivers across NZ.  There are many who would benefit from this including 
-o	Water quality
-o	Flood monitoring
-o	Recreation
-o	Irrigation
-o	Climate modeling
-o	Environmental protection
+* Water quality
+* Flood monitoring
+* Recreation
+* Irrigation
+* Climate modeling
+* Environmental protection
 •	For the purposes of this prototype we have chosen to demonstrate the value provide to resilience to flooding
 •	About data reuse enabling simplified access to reduce cost and provide access to authoritative data. 
 
@@ -17,38 +17,39 @@ o	Environmental protection
 •	After a heavy rain increased flows may cause the riverbed to change shape
 •	Because of this after, the next heavy rain, water may go to new locations where it is not planned or managed.  This is a bad thing.  May pose new threats to people, property and the systems designed to protect these from flooding.
 •	Therefore we need to determine any changes to 
-o	Who is at risk from floods
-o	How they are protected
+* Who is at risk from floods
+* How they are protected
 •	Who needs the most help is difficult to tell because 
-o	Measurements are not consistent across authorities
-o	Naming conventions differ
+* Measurements are not consistent across authorities
+* Naming conventions differ
 
 
 Examining the morphological changes after flooding event to plan for future flooding events and analyse risks to critical/cultural (include Maori) protection assets
 
 
-Problem
+## **Problem**
 •	Numerous sensors for rivers across NZ
-o	Cannot easily merge data across regions, between regions or link to related data.
+* Cannot easily merge data across regions, between regions or link to related data.
 •	Standardised national common vocabulary, naming and indexing conventions are not implemented 
-o	Creates uncertainty – Is this thing the same as that thing?  How can I find the thing I am looking for?
-o	Unambiguously Connect sensors to the things they are sensing e.g. river sensor to river segment being monitored.
-o	Uncertainty if the descriptive terms from different providers match?
+* Creates uncertainty – Is this thing the same as that thing?  How can I find the thing I am looking for?
+* Unambiguously Connect sensors to the things they are sensing e.g. river sensor to river segment being monitored.
+* Uncertainty if the descriptive terms from different providers match?
 
-Benefits
+## **Benefits**
 •	Will allow a harmonized view of data from sensors
 •	Standard indexing of hydro network feature and stations
 •	Unambiguously link sensors to the things they are sensing
 •	Fixing these problems will allow the creation of a basic infrastructure that will support a large number of end user and use cases
-o	Water quality
-o	Flood monitoring
-o	Recreation
-o	Irrigation
-o	Climate modeling
-o	Environmental protection
-Solutions
+* Water quality
+* Flood monitoring
+* Recreation
+* Irrigation
+* Climate modeling
+* Environmental protection
 
-Major points
+## **Solutions**
+
+## Major points
 •	One view of authoritative hydrometric sites in NZ river network
 •	registry of authoritative data providers
 •	harmonisation of data models
@@ -59,7 +60,7 @@ Major points
 •	Exploring the best option of time series data display (cross-sections/long-sections)
 •	Empowering a federated architecture for any temporal/spatial environmental observation in a national context
 
-Long Term impact
+## Long Term impact
 •	To connect to spatial relevance/context - Reestablishment of authoritative
 •	river naming index
 •	site name index
@@ -77,7 +78,7 @@ Long Term impact
 •	NZ environmental observation catalogue for international partnership
 •	Feed into WMO Information System GBIF GEOSS
 
-Story points
+## Story points
 
 •	Hutt Valley as focus area?
 •	How do floods modify the geomorphology of catchments?
