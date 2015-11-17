@@ -9,14 +9,15 @@
 * Irrigation
 * Climate modeling
 * Environmental protection
-•	For the purposes of this prototype we have chosen to demonstrate the value provide to resilience to flooding
-•	About data reuse enabling simplified access to reduce cost and provide access to authoritative data. 
+
+For the purposes of this prototype we have chosen to demonstrate the value provide to resilience to flooding
+About data reuse enabling simplified access to reduce cost and provide access to authoritative data. 
 
 
-•	TAs hold primary responsibility for monitoring rivers and providing protection from flooding
-•	After a heavy rain increased flows may cause the riverbed to change shape
-•	Because of this after, the next heavy rain, water may go to new locations where it is not planned or managed.  This is a bad thing.  May pose new threats to people, property and the systems designed to protect these from flooding.
-•	Therefore we need to determine any changes to 
+TAs hold primary responsibility for monitoring rivers and providing protection from flooding
+After a heavy rain increased flows may cause the riverbed to change shape
+Because of this after, the next heavy rain, water may go to new locations where it is not planned or managed.  This is a bad thing.  May pose new threats to people, property and the systems designed to protect these from flooding.
+Therefore we need to determine any changes to 
 * Who is at risk from floods
 * How they are protected
 •	Who needs the most help is difficult to tell because 
