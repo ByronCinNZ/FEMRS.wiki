@@ -71,19 +71,19 @@ Fixing these problems will allow the creation of a basic infrastructure that wil
 
 ## Long Term impact
 * To connect to spatial relevance/context - Reestablishment of authoritative
-* river naming index
-* site name index
+  * river naming index
+  * site name index
 * Documentation and recommendations on 
-* best practice
-* lessons learnt
-* seed grant
-* governance
-* national implementation
-* conventions and policies supporting linked data
-* Uri naming
-* architecture
-* persistance
-* resource needs / long term funding
+  * best practice
+  * lessons learnt
+  * seed grant
+  * governance
+  * national implementation
+  * conventions and policies supporting linked data
+  * Uri naming
+  * architecture
+  * persistance
+  * resource needs / long term funding
 * NZ environmental observation catalogue for international partnership
 * Feed into WMO Information System GBIF GEOSS
 
