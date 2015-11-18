@@ -3,28 +3,28 @@
 ## Summary
 
 This project seeks to provide basic infrastructure to support a harmonized approach to monitoring rivers across NZ.  There are many who would benefit from this including 
-* Water quality
-* Flood monitoring
-* Recreation
-* Irrigation
-* Climate modeling
-* Environmental protection
+  * Water quality
+  * Flood monitoring
+  * Recreation
+  * Irrigation
+  * Climate modeling
+  * Environmental protection
 
-For the purposes of this prototype we have chosen to demonstrate the value provide to resilience to flooding
-About data reuse enabling simplified access to reduce cost and provide access to authoritative data. 
+* For the purposes of this prototype we have chosen to demonstrate the value provide to resilience to flooding
+* About data reuse enabling simplified access to reduce cost and provide access to authoritative data. 
 
 
-TAs hold primary responsibility for monitoring rivers and providing protection from flooding
-After a heavy rain increased flows may cause the riverbed to change shape
-Because of this after, the next heavy rain, water may go to new locations where it is not planned or managed.  This is a bad thing.  May pose new threats to people, property and the systems designed to protect these from flooding.
+* TAs hold primary responsibility for monitoring rivers and providing protection from flooding
+* After a heavy rain increased flows may cause the riverbed to change shape
+* Because of this, after the next heavy rain, water may go to new locations where it is not planned or managed.  This is a bad thing.  May pose new threats to people, property and the systems designed to protect these from flooding.
 
-Therefore we need to determine any changes to 
-* Who is at risk from floods
-* How they are protected
+* Therefore we need to determine any changes to 
+  * Who is at risk from floods
+  * How they are protected
 
-Who needs the most help is difficult to tell because 
-* Measurements are not consistent across authorities
-* Naming conventions differ
+* Who needs the most help is difficult to tell because 
+  * Measurements are not consistent across authorities
+  * Naming conventions differ
 
 
 Examining the morphological changes after flooding event to plan for future flooding events and analyse risks to critical/cultural (include Maori) protection assets
