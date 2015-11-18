@@ -27,33 +27,33 @@
   * Naming conventions differ
 
 
-- Examining the morphological changes after flooding event to plan for future flooding events and analyse risks to critical/cultural (include Maori) protection assets
+* Examining the morphological changes after flooding event to plan for future flooding events and analyse risks to critical/cultural (include Maori) protection assets
 
 
 ## Problem
-Numerous sensors for rivers across NZ
-* Cannot easily merge data across regions, between regions or link to related data.
+* Numerous sensors for rivers across NZ
+  * Cannot easily merge data across regions, between regions or link to related data.
 
-Standardised national common vocabulary, naming and indexing conventions are not implemented 
-* Creates uncertainty – Is this thing the same as that thing?  How can I find the thing I am looking for?
+* Standardised national common vocabulary, naming and indexing conventions are not implemented 
+  * Creates uncertainty – Is this thing the same as that thing?  How can I find the thing I am looking for?
 * Unambiguously Connect sensors to the things they are sensing e.g. river sensor to river segment being monitored.
 * Uncertainty if the descriptive terms from different providers match?
 
 ## Benefits
 
-Will allow a harmonized view of data from sensors
+* Will allow a harmonized view of data from sensors
 
-Standard indexing of hydro network feature and stations
+* Standard indexing of hydro network feature and stations
 
-Unambiguously link sensors to the things they are sensing
+* Unambiguously link sensors to the things they are sensing
 
-Fixing these problems will allow the creation of a basic infrastructure that will support a large number of end user and use cases:
-* Water quality
-* Flood monitoring
-* Recreation
-* Irrigation
-* Climate modeling
-* Environmental protection
+* Fixing these problems will allow the creation of a basic infrastructure that will support a large number of end user and use cases:
+  * Water quality
+  * Flood monitoring
+  * Recreation
+  * Irrigation
+  * Climate modeling
+  * Environmental protection
 
 ## Solutions
 
