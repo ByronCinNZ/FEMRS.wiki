@@ -92,17 +92,17 @@
 * Hutt Valley as focus area?
 * How do floods modify the geomorphology of catchments?
 * We are enabling harmonised discovery of hydrologic observations federated across various agencies through implementation of national registries / standards based mechanisms
-* Looking into morphological changes after flooding event to plan for future flooding events and analyse risks to critical/cultural (include Maori) protection assets
-* Information flow
-* Choosing a river
-* Looking at reaches
-* Discovering what time series info is available
-* accessing analysing x-sectional information/data
-* Requires
-  * harmonisation between time series of hydrological information and reach characteristics
-  * geomorphology
+  * Looking into morphological changes after flooding event to plan for future flooding events and analyse risks to critical/cultural (include Maori) protection assets
+    * Information flow
+      * Choosing a river
+      * Looking at reaches
+      * Discovering what time series info is available
+      * accessing analysing x-sectional information/data
+    * Requires
+      * harmonisation between time series of hydrological information and reach characteristics
+      * geomorphology
 
-* Bring together data from a selected set of councils and NIWA
+  * Bring together data from a selected set of councils and NIWA
 
 * About data reuse enabling simplified access to reduce cost and provide access to authoritative data. 
 
