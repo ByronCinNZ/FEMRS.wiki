@@ -27,7 +27,7 @@
   * Naming conventions differ
 
 
-Examining the morphological changes after flooding event to plan for future flooding events and analyse risks to critical/cultural (include Maori) protection assets
+- Examining the morphological changes after flooding event to plan for future flooding events and analyse risks to critical/cultural (include Maori) protection assets
 
 
 ## Problem
