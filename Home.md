@@ -2,7 +2,7 @@
 
 ## Summary
 
-This project seeks to provide basic infrastructure to support a harmonized approach to monitoring rivers across NZ.  There are many who would benefit from this including 
+* This project seeks to provide basic infrastructure to support a harmonized approach to monitoring rivers across NZ.  There are many who would benefit from this including 
   * Water quality
   * Flood monitoring
   * Recreation
