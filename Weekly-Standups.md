@@ -7,7 +7,7 @@
 
 ## 27 January 2016
 
-## Byron
+### Byron
 
 * Summary doc on Github wiki. 
 * Kick off of Semantic Web meetup group. Share and gain expertise
@@ -23,4 +23,26 @@
 
 * Discussion about Architecture doc contents.  Consensus is that it should be NEII plus any variations or special notes.  Reuse don't recreate wherever possible approach.  Site other relevant docs wherever possible, e.g. OGC, ISO.
 
-## Next meeting 3 February 2016
+## 3 February 2016
+
+### Byron
+
+* Continue coordinating with broader NRS - primarily through Linn Murphy
+* Shared OGC Blog post with LINZ internal to help explain bigger picture
+* Arranged travel to Christchurch 17 - 18 Feb.  Will meet with Jochen and Alistair
+
+### Alistair
+
+* Delay in getting the DNS assigned and made visible through firewall.  Should be available this afternoon to selected individuals (our team).
+
+### Adrienne
+
+* ALGIM URI Design Guideline proposal to be circulated for approval. 
+* Next step is for the DIA CIO to approve.  Uncertain of timeframe for this.  Will report back progress next week
+* Question about Architecture document being assigned to Adrienne.  Adrienne is lead but does not need to do it all.  NEII will be basis.  Use existing documentation as much as possible.
+
+### Sean
+
+* Nothing to report this week.
+
+## Next meeting 10 February 2016
