@@ -10,7 +10,7 @@
   * Climate modeling
   * Environmental protection
 
-* For the purposes of this prototype we have chosen to demonstrate the value provide to resilience to flooding
+* For the purposes of this prototype we have chosen to demonstrate ?? (Dairy Intensification?)
 * About data reuse enabling simplified access to reduce cost and provide access to authoritative data. 
 
 
