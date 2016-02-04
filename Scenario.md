@@ -14,22 +14,6 @@
 * About data reuse enabling simplified access to reduce cost and provide access to authoritative data. 
 
 
-* TAs hold primary responsibility for monitoring rivers and providing protection from flooding
-* After a heavy rain increased flows may cause the riverbed to change shape
-* Because of this, after the next heavy rain, water may go to new locations where it is not planned or managed.  This is a bad thing.  May pose new threats to people, property and the systems designed to protect these from flooding.
-
-* Therefore we need to determine any changes to 
-  * Who is at risk from floods
-  * How they are protected
-
-* Who needs the most help is difficult to tell because 
-  * Measurements are not consistent across authorities
-  * Naming conventions differ
-
-
-* Examining the morphological changes after flooding event to plan for future flooding events and analyse risks to critical/cultural (include Maori) protection assets
-
-
 ## Problem
 * Numerous sensors for rivers across NZ
   * Cannot easily merge data across regions, between regions or link to related data.
@@ -87,21 +71,5 @@
 * NZ environmental observation catalogue for international partnership
 * Feed into WMO Information System GBIF GEOSS
 
-## Story points
-
-* Hutt Valley as focus area?
-* How do floods modify the geomorphology of catchments?
-* We are enabling harmonised discovery of hydrologic observations federated across various agencies through implementation of national registries / standards based mechanisms
-  * Looking into morphological changes after flooding event to plan for future flooding events and analyse risks to critical/cultural (include Maori) protection assets
-    * Information flow
-      * Choosing a river
-      * Looking at reaches
-      * Discovering what time series info is available
-      * accessing analysing x-sectional information/data
-    * Requires
-      * harmonisation between time series of hydrological information and reach characteristics
-      * geomorphology
-
-  * Bring together data from a selected set of councils and NIWA
 
 * About data reuse enabling simplified access to reduce cost and provide access to authoritative data. 
