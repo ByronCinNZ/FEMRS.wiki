@@ -49,7 +49,7 @@
 
 ### Byron
 
-* Continue to coordinate with HRS group led by Linn Murphy.  Their aim is to have a seed funding bid to Treasury by late March which will be across the NRS/NEMS.  It is hoped that there may be some working examples in place from our work on this pilot to support this bid.
+* Continue to coordinate with NRS group led by Linn Murphy.  Their aim is to have a seed funding bid to Treasury by late March which will be across the NRS/NEMS.  It is hoped that there may be some working examples in place from our work on this pilot to support this bid.
 * Will attend the next NRS directors meeting (remotely).  Also will brief Jochen prior to same meeting.
 * Arranging face to face meeting with Jochen and Alistair 17 Feb in Christchurch.
 * Relaunch of the Semantic Web Meetup Group is underway.  First meeting for 2016 is scheduled for 24 Feb at LINZ Wellingtom.
