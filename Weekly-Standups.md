@@ -71,7 +71,7 @@
 
 * Planning a face to face meeting in Palmerston North on afternoon 1 March. 
    
-   * Do a stoke take.  
+   * Do a stock take.  
    * Demonstrate solutions developed thus far.  
    * Examine the backlog and make any adjustments. 
    * Decide on a detailed demonstration scenario.
