@@ -45,4 +45,35 @@
 
 * Nothing to report this week.
 
-## Next meeting 10 February 2016
+## 10 February 2016
+
+### Byron
+
+* Continue to coordinate with HRS group led by Linn Murphy.  Their aim is to have a seed funding bid to Treasury by late March which will be across the NRS/NEMS.  It is hoped that there may be some working examples in place from our work on this pilot to support this bid.
+* Will attend the next NRS directors meeting (remotely).  Also will brief Jochen prior to same meeting.
+* Arranging face to face meeting with Jochen and Alistair 17 Feb in Christchurch.
+* Relaunch of the Semantic Web Meetup Group is underway.  First meeting for 2016 is scheduled for 24 Feb at LINZ Wellingtom.
+
+### Alistair
+
+* Some issues with broken links necessitated taking down the test registry. Rebuilding and to be back up later today (10 Feb).
+* Currently investigating ideas about linking this with predicates from existing OWL Ontologies.
+
+### Adrienne
+
+* Has focused lately on registries with ALGIM.
+* Floating the idea of a registry seminar. This needs to be well focused and organised.
+* ALGIM has suggested that they may be able to host registries in the future.
+* There is a need to create a summary (white paper?) on registries - what they are all about and how they support linked data.
+* URI design white paper is going through approval process.  Final edits have been made. Looking for DIA to endorse and work with ALGIM on continued development of this capability.  Also looking for NEMS endorsement.
+
+### Other Business
+
+* Planning a face to face meeting in Palmerston North on afternoon 1 March. 
+   
+   * Do a stoke take.  
+   * Demonstrate solutions developed thus far.  
+   * Examine the backlog and make any adjustments. 
+   * Decide on a detailed demonstration scenario.
+
+## Next meeting 17 February 2016
