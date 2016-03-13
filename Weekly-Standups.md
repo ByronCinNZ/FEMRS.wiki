@@ -76,4 +76,35 @@
    * Examine the backlog and make any adjustments. 
    * Decide on a detailed demonstration scenario.
 
-## Next meeting 17 February 2016
+## 1 March Project Review in Palmerston North
+
+## 9 March
+
+### Byron
+
+* Report to team relevant updates from NRS seed fund bid meetings
+* BPS Seed fund money may go through in May
+* Need a clear definition of "done" for this pilot.  Working through the backlog at the face to face in Palmerston North on 1 March was a good start.
+* May have support from LINZ Architect Mike Horton for two days a week.  If so could work on cleaning up arch docs.
+* To share with Brent CRCSI Data Quality project proposal to assess future alignment
+
+### Adrienne
+
+* Simon Nitz of DMS has reaffirmed intent and interest in providing sample demo viewer platform.  Should be in touch with Byron soon to discuss.
+* Will lead effort to populate a version of the NEII vocabulary document to be suitable for this environment.
+
+### Brent
+
+* In catchup mode this week.
+
+### Alistair
+
+* Will begin creating user documentation for registry with plan to publish on external registry
+* Tidied up mediator services - Proxies
+* Currently writing architecture doc for Soil IE. (Same arch as we are using of course.)  could be haned over for others to make work for this pilot.
+
+### Sean
+
+* Talking to Linn Murphy about regional participation
+
+## Next meeting 16 March 2016
